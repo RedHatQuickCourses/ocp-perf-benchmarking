@@ -4,7 +4,7 @@ In this section, we will walk through a practical hands-on activity that illustr
 
 == Prerequisites:
 
-1. Install `kube-burner` binary or use the container image on your preferred system. Refer to the [installation guide](https://cloud-bulldozer.github.io/kube-burner/) for more details.
+1. Install `kube-burner` binary or use the container image on your preferred system. Refer to the https://kube-burner.github.io/kube-burner/latest/[installation guide] for more details.
 2. Access a running Kubernetes cluster (either local or cloud-based).
 3. Ensure `kubectl` is configured and can communicate with your target Kubernetes cluster.
 
@@ -317,4 +317,4 @@ image::grafana-kb.png[width=700]
 
 == Conclusion
 
-This hands-on activity has demonstrated how to configure and run kube-burner jobs for simulating control plane churn and measuring responsiveness. Through practical exercises like this, users can gain valuable insights into Kubernetes cluster performance under stress conditions. Remember to consult the comprehensive [kube-burner documentation](https://cloud-bulldozer.github.io/kube-burner/) for more in-depth guidance on using kube-burner's features and understanding test results.
+This hands-on activity has demonstrated how to configure and run kube-burner jobs for simulating control plane churn and measuring responsiveness. Through practical exercises like this, users can gain valuable insights into Kubernetes cluster performance under stress conditions. Remember to consult the comprehensive https://kube-burner.github.io/kube-burner/latest/[kube-burner documentation] for more in-depth guidance on using kube-burner's features and understanding test results.
